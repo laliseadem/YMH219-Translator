@@ -1,0 +1,15 @@
+# Derleme çıktıları
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Paket ve yayın çıktıları
+publish/
+*.nupkg
+
+# Yerel ayarlar / gizli bilgiler (API anahtarı kullanırsanız buraya)
+ayarlar.local.json
+appsettings.Local.json
+.env

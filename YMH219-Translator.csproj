@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>YMH219.Translator</RootNamespace>
+    <AssemblyName>YMH219-Translator</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Metni sesli okutmak için (Text-to-Speech, yalnızca Windows) -->
+    <PackageReference Include="System.Speech" Version="9.0.0" />
+  </ItemGroup>
+
+</Project>
