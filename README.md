@@ -49,8 +49,10 @@ MainForm.cs Arayüz (yalnızca kullanıcı etkileşimi)
 
 | Çeviri | Çevrimdışı hata mesajı |
 | --- | --- |
-| ![Çeviri](docs/ekran1.png) | ![Çeviri](docs/ekran2.png) |
-| ![Hata](docs/ekran3.png) |
+| ![Çeviri](docs/ekran1.png) | ![Hata](docs/ekran3.png) |
+| ![Çeviri](docs/ekran2.png) |
+
+
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
